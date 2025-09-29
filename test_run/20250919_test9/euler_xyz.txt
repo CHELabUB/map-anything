@@ -1,0 +1,8 @@
+# yaw,pitch,roll are ZYX Euler angles in DEGREES derived from cam2world rotation
+# yaw: about world Z, pitch: about world Y, roll: about world X
+view_index	image_path	yaw_deg	pitch_deg	roll_deg	x	y	z
+0	view_000	0.002941	0.005788	0.005009	0.000958	0.001303	0.007918
+1	view_001	0.071996	0.339469	-0.420326	0.295720	0.673455	4.622114
+2	view_002	0.264113	0.504061	-0.532535	0.619564	1.384272	9.476328
+3	view_003	0.431325	0.300210	-1.492439	0.964472	2.035185	13.992025
+4	view_004	0.329100	0.497818	0.043431	1.152179	2.530050	17.356585
